@@ -12,20 +12,17 @@
 <body>
 
   <header>
+    <p class="eyebrow">CIENCIA · CONOCIMIENTO · HERRAMIENTAS</p>
     <div class="logo">
       <div class="logo-icon">🧪</div>
       <h1>Jokin's <span>Hub</span></h1>
     </div>
-    <p>Conjunto de aplicaciones con una gran diversidad de funcionalidades</p>
+    <p>Tu espacio de trabajo para investigar, conectar y avanzar.</p>
   </header>
 
   <main>
-
-    <!-- ── Laboratorio de Priones ── -->
-    <section class="section">
-      <p class="section-title">Laboratorio de Priones</p>
+    <section class="section" data-order-key="main-tools" aria-label="Aplicaciones">
       <div class="grid">
-
         <a class="card" draggable="true" href="https://research-tools-production.up.railway.app" target="_blank" rel="noopener">
           <div class="card-icon">🔬</div>
           <div class="card-title">Research Tools</div>
@@ -38,61 +35,78 @@
           <div class="card-desc">Aplicación integral para la gestión de recursos basados en el conocimiento.</div>
         </a>
 
+        <a class="card" draggable="true" href="https://rincon-antiburocrata-production.up.railway.app" target="_blank" rel="noopener">
+          <div class="card-icon">📎</div>
+          <div class="card-title">Rincón Antiburocrata</div>
+          <div class="card-desc">Automatización de tareas administrativas y documentación.</div>
+        </a>
+
+        <a class="card" draggable="true" href="https://jokins-tools-production.up.railway.app" target="_blank" rel="noopener">
+          <div class="card-icon">🛠️</div>
+          <div class="card-title">Herramientas Jokin</div>
+          <div class="card-desc">Conjunto de herramientas de uso general del laboratorio.</div>
+        </a>
+
+        <a class="card" draggable="true" href="https://feep-production.up.railway.app/" target="_blank" rel="noopener">
+          <div class="card-icon">🤝</div>
+          <div class="card-title">FEEP</div>
+          <div class="card-desc">Accede al portal de la Fundación Española de Enfermedades Priónicas.</div>
+        </a>
+
+        <a class="card" draggable="true" href="https://web-production-45597935.up.railway.app/#/inicio" target="_blank" rel="noopener">
+          <div class="card-logo"><img src="ciberinfec.svg" alt="" /></div>
+          <div class="card-title">CIBERINFEC</div>
+          <div class="card-desc">Centro de Investigación Biomédica en Red de Enfermedades Infecciosas (ISCIII): resistencia a antimicrobianos, VIH/ITS, salud global e infecciones en inmunodeprimidos.</div>
+        </a>
+
+        <a class="card" draggable="true" href="https://web-production-9bf2915d.up.railway.app/" target="_blank" rel="noopener">
+          <div class="card-logo"><img src="cost.svg" alt="" /></div>
+          <div class="card-title">PRIONIER Hub</div>
+          <div class="card-desc">Espacio de trabajo privado de la COST Action CA25151, Human Prion Disease International Network (PRIONIER).</div>
+        </a>
       </div>
     </section>
 
-    <!-- ── Investigación clínica ── -->
     <section class="section">
-      <p class="section-title">Investigación clínica</p>
+      <h2 class="section-title">Investigación clínica</h2>
       <div class="grid" id="ic-grid">
 
-        <div class="cat-card" data-panel="ic-consent">
-          <div class="card-icon">🖊️</div>
-          <div class="card-title">Consentimientos informados</div>
-          <span class="chevron">▼</span>
-        </div>
+        <button type="button" class="cat-card" data-panel="ic-consent" aria-controls="ic-consent" aria-expanded="false">
+          <span class="card-icon">🖊️</span>
+          <span class="card-title">Consentimientos informados</span>
+          <span class="chevron">▼</span></button>
 
-        <div class="cat-card" data-panel="ic-bbdd">
-          <div class="card-icon">🗄️</div>
-          <div class="card-title">Bases de datos</div>
-          <span class="chevron">▼</span>
-        </div>
+        <button type="button" class="cat-card" data-panel="ic-bbdd" aria-controls="ic-bbdd" aria-expanded="false">
+          <span class="card-icon">🗄️</span>
+          <span class="card-title">Bases de datos</span>
+          <span class="chevron">▼</span></button>
 
-        <div class="cat-card" data-panel="ic-seguimiento">
-          <div class="card-icon">📅</div>
-          <div class="card-title">Programas de seguimiento</div>
-          <span class="chevron">▼</span>
-        </div>
+        <button type="button" class="cat-card" data-panel="ic-seguimiento" aria-controls="ic-seguimiento" aria-expanded="false">
+          <span class="card-icon">📅</span>
+          <span class="card-title">Programas de seguimiento</span>
+          <span class="chevron">▼</span></button>
 
-        <div class="cat-card" data-panel="ic-escalas">
-          <div class="card-icon">📊</div>
-          <div class="card-title">Escalas clínicas</div>
-          <span class="chevron">▼</span>
-        </div>
+        <button type="button" class="cat-card" data-panel="ic-escalas" aria-controls="ic-escalas" aria-expanded="false">
+          <span class="card-icon">📊</span>
+          <span class="card-title">Escalas clínicas</span>
+          <span class="chevron">▼</span></button>
 
-        <div class="cat-card" data-panel="ic-historia">
-          <div class="card-icon">🌿</div>
-          <div class="card-title">Historia natural</div>
-          <span class="chevron">▼</span>
-        </div>
+        <button type="button" class="cat-card" data-panel="ic-historia" aria-controls="ic-historia" aria-expanded="false">
+          <span class="card-icon">🌿</span>
+          <span class="card-title">Historia natural</span>
+          <span class="chevron">▼</span></button>
 
-        <div class="cat-card" data-panel="ic-cuestionarios">
-          <div class="card-icon">📝</div>
-          <div class="card-title">Cuestionarios</div>
-          <span class="chevron">▼</span>
-        </div>
+        <button type="button" class="cat-card" data-panel="ic-cuestionarios" aria-controls="ic-cuestionarios" aria-expanded="false">
+          <span class="card-icon">📝</span>
+          <span class="card-title">Cuestionarios</span>
+          <span class="chevron">▼</span></button>
 
-        <div class="cat-card" data-panel="ic-donacion">
-          <div class="card-icon">🧬</div>
-          <div class="card-title">Donación de muestras</div>
-          <span class="chevron">▼</span>
-        </div>
+        <button type="button" class="cat-card" data-panel="ic-donacion" aria-controls="ic-donacion" aria-expanded="false">
+          <span class="card-icon">🧬</span>
+          <span class="card-title">Donación de muestras</span>
+          <span class="chevron">▼</span></button>
 
-<div class="cat-card" data-panel="ic-otras">
-          <div class="card-icon">🔧</div>
-          <div class="card-title">Otras aplicaciones</div>
-          <span class="chevron">▼</span>
-        </div>
+
 
       </div>
 
@@ -165,100 +179,12 @@
             <div class="card-title">Donaciones</div>
             <div class="card-desc">Instrucciones y vías para apoyar la investigación del laboratorio.</div>
           </a>
-          <a class="card" href="https://generador-certificados-production-ac44.up.railway.app" target="_blank" rel="noopener">
-            <div class="card-icon">🏅</div>
-            <div class="card-title">Generador de Certificados</div>
-            <div class="card-desc">Creación automática de certificados y documentos oficiales.</div>
-          </a>
         </div>
       </div>
 
-      <div class="cat-panel" id="ic-otras">
-        <div class="grid">
-          <a class="card" href="https://dni-production.up.railway.app" target="_blank" rel="noopener">
-            <div class="card-icon">🪪</div>
-            <div class="card-title">Consulta DNI</div>
-            <div class="card-desc">Herramienta de validación y consulta de datos de identidad.</div>
-          </a>
-        </div>
-      </div>
+
 
     </section>
-
-    <!-- ── Adhocracia ── -->
-    <section class="section">
-      <p class="section-title">Adhocracia</p>
-      <div class="grid">
-
-        <a class="card" draggable="true" href="https://rincon-antiburocrata-production.up.railway.app" target="_blank" rel="noopener">
-          <div class="card-icon">📎</div>
-          <div class="card-title">Rincón Antiburocrata</div>
-          <div class="card-desc">Automatización de tareas administrativas y documentación.</div>
-        </a>
-
-      </div>
-    </section>
-
-    <!-- ── Herramientas de Jokin ── -->
-    <section class="section">
-      <p class="section-title">Herramientas de Jokin</p>
-      <div class="grid">
-
-        <a class="card" draggable="true" href="https://jokins-tools-production.up.railway.app" target="_blank" rel="noopener">
-          <div class="card-icon">🛠️</div>
-          <div class="card-title">Herramientas Jokin</div>
-          <div class="card-desc">Conjunto de herramientas de uso general del laboratorio.</div>
-        </a>
-
-      </div>
-    </section>
-
-    <div class="section-row">
-
-    <!-- ── Fundación Española de Enfermedades Priónicas ── -->
-    <section class="section">
-      <p class="section-title">Fundación Española de Enfermedades Priónicas</p>
-      <div class="grid">
-
-        <a class="card" draggable="true" href="https://whatsapp-feep-production.up.railway.app" target="_blank" rel="noopener">
-          <div class="card-icon">💬</div>
-          <div class="card-title">WhatsApp FEEP</div>
-          <div class="card-desc">Canal de comunicación con pacientes y familias vía WhatsApp.</div>
-        </a>
-
-      </div>
-    </section>
-
-    <!-- ── CIBERINFEC ── -->
-    <section class="section">
-      <p class="section-title">CIBERINFEC</p>
-      <div class="grid">
-
-        <a class="card" draggable="true" href="https://web-production-45597935.up.railway.app/#/inicio" target="_blank" rel="noopener">
-          <div class="card-logo"><img src="ciberinfec.svg" alt="CIBERINFEC" /></div>
-          <div class="card-title">CIBERINFEC</div>
-          <div class="card-desc">Centro de Investigación Biomédica en Red de Enfermedades Infecciosas (ISCIII): resistencia a antimicrobianos, VIH/ITS, salud global e infecciones en inmunodeprimidos.</div>
-        </a>
-
-      </div>
-    </section>
-
-    <!-- ── COST Action ── -->
-    <section class="section">
-      <p class="section-title">COST Action</p>
-      <div class="grid">
-
-        <a class="card" draggable="true" href="https://web-production-9bf2915d.up.railway.app/" target="_blank" rel="noopener">
-          <div class="card-logo"><img src="cost.svg" alt="COST" class="logo-tall" /></div>
-          <div class="card-title">PRIONIER Hub</div>
-          <div class="card-desc">Espacio de trabajo privado de la COST Action CA25151, Human Prion Disease International Network (PRIONIER).</div>
-        </a>
-
-      </div>
-    </section>
-
-    </div>
-
   </main>
 
   <footer>
@@ -275,12 +201,13 @@ document.querySelectorAll('.cat-card').forEach(card => {
 
     // Close all panels and deactivate all cat-cards in this section
     card.closest('.section').querySelectorAll('.cat-panel').forEach(p => p.classList.remove('open'));
-    card.closest('.section').querySelectorAll('.cat-card').forEach(c => c.classList.remove('active'));
+    card.closest('.section').querySelectorAll('.cat-card').forEach(c => { c.classList.remove('active'); c.setAttribute('aria-expanded', 'false'); });
 
     if (!isOpen) {
       panel.classList.add('open');
       card.classList.add('active');
-      panel.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+      card.setAttribute('aria-expanded', 'true');
+      panel.scrollIntoView({ behavior: window.matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth', block: 'nearest' });
     }
   });
 });
@@ -293,7 +220,7 @@ if (window.matchMedia('(hover: hover) and (pointer: fine)').matches) {
   function saveOrder() {
     const order = {};
     document.querySelectorAll('.section').forEach(section => {
-      const id = section.querySelector('.section-title').textContent.trim();
+      const id = section.dataset.orderKey || section.querySelector('.section-title').textContent.trim();
       order[id] = [...section.querySelectorAll('.card')].map(c => c.href);
     });
     localStorage.setItem(STORE_KEY, JSON.stringify(order));
@@ -303,7 +230,7 @@ if (window.matchMedia('(hover: hover) and (pointer: fine)').matches) {
     const saved = JSON.parse(localStorage.getItem(STORE_KEY) || 'null');
     if (!saved) return;
     document.querySelectorAll('.section').forEach(section => {
-      const id = section.querySelector('.section-title').textContent.trim();
+      const id = section.dataset.orderKey || section.querySelector('.section-title').textContent.trim();
       const hrefs = saved[id];
       if (!hrefs) return;
       const grid = section.querySelector('.grid');
