@@ -100,6 +100,12 @@ main {
   column-gap: var(--gap);
 }
 
+.section-row .section-title {
+  min-height: calc(2 * 0.7rem * 1.6 + 0.5rem);
+  display: flex;
+  align-items: flex-end;
+}
+
 .section-row .grid {
   grid-template-columns: 1fr;
 }
@@ -182,6 +188,10 @@ main {
   height: 22px;
   width: auto;
   display: block;
+}
+
+.card-logo img.logo-tall {
+  height: 34px;
 }
 
 .card-title {
